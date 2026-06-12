@@ -1,8 +1,10 @@
 ## Hello Visitor Friends!
 
-A place to learn programming and post my projects.
+A place for programming and my little leggy projects.
 
 Hydroponics enthusiast, degenerate uranium trader, and thinker of silly thoughts.
+
+Learning computers is a form of self actualization and paradoxically a cosmic punishment for only the strongest to indulge in :3
 
 Thanks for stopping by!
 

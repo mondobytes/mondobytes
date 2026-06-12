@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hello Visitor Friends!
+
+A place to learn programming and post my projects.
+
+Hydroponics enthusiast, degenerate uranium trader, and thinker of silly thoughts.
+
+Thanks for stopping by!
 
 <!--
 **mondobytes/mondobytes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
